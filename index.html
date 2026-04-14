@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Askasia — Coffee Shop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+ 
+<!-- ===== NAVBAR ===== -->
+<nav>
+  <div class="logo">Askasia <span>Coffee</span></div>
+  <ul>
+    <li><a href="#about">Tentang</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#experience">Suasana</a></li>
+    <li><a href="#info">Lokasi</a></li>
+  </ul>
+ <a href="https://wa.me/6287841163649?text=Halo%20saya%20mau%20pesan%20kopi%20nih%20" 
+   class="btn btn-primary" 
+   target="_blank">
+  Pesan Sekarang
+</a>
+</nav>
+ 
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="hero-eyebrow">
+  <img src="img/logo.jpg" alt="logo" class="logo-eyebrow">
+  Est. 2019 · Depok, Jawa Barat
+</p>
+    <h1 class="hero-title">Di mana <em>waktu</em><br>terasa<br>lebih lambat.</h1>
+    <p class="hero-desc">Kopi askasia hadir untuk kamu yang ingin sejenak berhenti dari kebisingan. Satu tegukan, seribu kenangan.</p>
+    <div class="btn-group">
+      <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+      <a href="#about" class="btn btn-outline">Kenali Kami</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="coffee-ring">
+      <div class="orbit"><div class="orbit-dot"></div></div>
+     <div class="coffee-inner">
+  <div class="logo">Askasia <span>Coffee</span></div>
+    </div>
+    <div class="hero-badge">
+      <strong>4.9★</strong>
+      Rating Google<br>dari 1,200+ ulasan
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== MARQUEE ===== -->
+<div class="marquee-wrap">
+  <div class="marquee">
+    <span>Espresso</span><span class="dot">✦</span>
+    <span>Pour Over</span><span class="dot">✦</span>
+    <span>Cold Brew</span><span class="dot">✦</span>
+    <span>Kopi Susu</span><span class="dot">✦</span>
+    <span>Matcha Latte</span><span class="dot">✦</span>
+    <span>Croissant</span><span class="dot">✦</span>
+    <span>Free WiFi</span><span class="dot">✦</span>
+    <span>Cozy Vibes</span><span class="dot">✦</span>
+    <span>Espresso</span><span class="dot">✦</span>
+    <span>Pour Over</span><span class="dot">✦</span>
+    <span>Cold Brew</span><span class="dot">✦</span>
+    <span>Kopi Susu</span><span class="dot">✦</span>
+    <span>Matcha Latte</span><span class="dot">✦</span>
+    <span>Croissant</span><span class="dot">✦</span>
+    <span>Free WiFi</span><span class="dot">✦</span>
+    <span>Cozy Vibes</span><span class="dot">✦</span>
+  </div>
+</div>
+ 
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="about-text fade-in">
+    <p class="section-label">Cerita Kami</p>
+    <h2 class="section-title">Lebih dari sekadar<br><em>secangkir kopi.</em></h2>
+    <p>Kami percaya bahwa kopi yang baik bukan hanya soal rasa, tapi soal momen. Kopi Askasia lahir dari kerinduan akan ruang yang hangat — tempat di mana percakapan mengalir dan ide-ide besar muncul.</p>
+    <p>Biji kopi kami dipilih langsung dari petani lokal di Aceh, Flores, dan Toraja, diproses dengan cermat agar setiap cangkir menceritakan kisahnya sendiri.</p>
+    <div class="about-stats">
+      <div>
+        <div class="stat-num">5+</div>
+        <div class="stat-label">Tahun Berdiri</div>
+      </div>
+      <div>
+        <div class="stat-num">40+</div>
+        <div class="stat-label">Varian Menu</div>
+      </div>
+      <div>
+        <div class="stat-num">3</div>
+        <div class="stat-label">Asal Biji Kopi</div>
+      </div>
+    </div>
+  </div>
+  <div class="about-image fade-in">
+    <div class="img-card">☕</div>
+    <div class="img-float">"Setiap tegukan adalah<br>cerita yang berbeda."</div>
+  </div>
+</section>
+ 
+<!-- ===== MENU ===== -->
+<section class="menu-section" id="menu">
+  <div class="menu-header fade-in">
+    <p class="section-label">Yang Kami Sajikan</p>
+    <h2 class="section-title">Menu <em>Pilihan</em></h2>
+  </div>
+  <div class="menu-tabs">
+   <button class="tab active" data-filter="all">Semua</button>
+<button class="tab" data-filter="kopi">Kopi</button>
+<button class="tab" data-filter="non-kopi">Non-Kopi</button>
+<button class="tab" data-filter="makanan">Makanan</button>
+  </div>
+  <div class="menu-grid fade-in">
+   <div class="menu-item" data-category="kopi">
+      <span class="menu-emoji">☕</span>
+      <h3 class="menu-name">Senja Espresso</h3>
+      <p class="menu-desc">Espresso double shot dengan crema tebal, dari biji Toraja single origin.</p>
+      <span class="menu-price">Rp 28.000</span>
+      <span class="menu-arrow">↗</span>
+    </div>
+  <div class="menu-item" data-category="kopi">
+      <span class="menu-emoji">🥛</span>
+      <h3 class="menu-name">Kopi Susu Senja</h3>
+      <p class="menu-desc">Espresso lembut berpadu susu segar, disajikan hangat maupun dingin.</p>
+      <span class="menu-price">Rp 35.000</span>
+      <span class="menu-arrow">↗</span>
+    </div>
+    <div class="menu-item" data-category="kopi">
+      <span class="menu-emoji">🧊</span>
+      <h3 class="menu-name">Cold Brew Aceh</h3>
+      <p class="menu-desc">Kopi Gayo diseduh dingin 18 jam, hasil: smooth, bold, tak terlupakan.</p>
+      <span class="menu-price">Rp 38.000</span>
+      <span class="menu-arrow">↗</span>
+    </div>
+    <div class="menu-item" data-category="non-kopi">
+      <span class="menu-emoji">🍵</span>
+      <h3 class="menu-name">Matcha Latte</h3>
+      <p class="menu-desc">Matcha premium asal Uji Jepang dengan susu oat creamy dan sedikit vanilla.</p>
+      <span class="menu-price">Rp 42.000</span>
+      <span class="menu-arrow">↗</span>
+    </div>
+    <div class="menu-item" data-category="kopi">
+      <span class="menu-emoji">🌊</span>
+      <h3 class="menu-name">Pour Over Flores</h3>
+      <p class="menu-desc">Diseduh manual dengan metode V60, menghadirkan cita rasa floral dan fruity.</p>
+      <span class="menu-price">Rp 45.000</span>
+      <span class="menu-arrow">↗</span>
+    </div>
+    <div class="menu-item" data-category="makanan">
+      <span class="menu-emoji">🥐</span>
+      <h3 class="menu-name">Butter Croissant</h3>
+      <p class="menu-desc">Croissant lapis demi lapis, dipanggang segar setiap pagi, renyah sempurna.</p>
+      <span class="menu-price">Rp 32.000</span>
+      <span class="menu-arrow">↗</span>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== EXPERIENCE ===== -->
+<section class="experience" id="experience">
+  <div class="exp-text fade-in">
+    <p class="section-label">Suasana & Fasilitas</p>
+    <h2 class="section-title">Ruang untuk<br><em>berpikir,</em><br>berkarya, bersantai.</h2>
+    <p style="opacity:0.65; line-height:1.9; font-size:0.95rem;">Kopi Askasia dirancang sebagai ruang ketiga — bukan rumah, bukan kantor. Tempat di mana kamu bisa benar-benar hadir.</p>
+    <a href="#info" class="btn btn-outline">Temukan Kami</a>
+  </div>
+  <div class="exp-cards fade-in">
+    <div class="exp-card">
+      <div class="exp-icon">📶</div>
+      <h4>WiFi Super Cepat</h4>
+      <p>Koneksi fiber 200Mbps, bebas digunakan selama kamu di sini.</p>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon">🔌</div>
+      <h4>Stop Kontak Tersedia</h4>
+      <p>Setiap meja dilengkapi colokan listrik dan USB charger.</p>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon">🎵</div>
+      <h4>Musik Pilihan</h4>
+      <p>Playlist jazz lo-fi yang bikin fokus dan pikiran tenang.</p>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon">🌿</div>
+      <h4>Nuansa Alam</h4>
+      <p>Tanaman hijau dan pencahayaan warm yang menenangkan mata.</p>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials">
+  <div class="menu-header fade-in">
+    <p class="section-label">Kata Mereka</p>
+    <h2 class="section-title">Ulasan <em>Pelanggan</em></h2>
+  </div>
+  <div class="testi-grid fade-in">
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-quote">"Askasia kopi beneran jadi tempat favorit saya buat kerja remote. Kopinya enak, tempatnya nyaman banget, dan staffnya ramah."</p>
+      <span class="testi-author">— Rina A., Graphic Designer</span>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-quote">"Cold Brew Aceh-nya JUARA. Udah jadi langganan tiap minggu. Gak ada yang ngalahin rasa kopinya di Depok."</p>
+      <span class="testi-author">— Bagas P., Mahasiswa UI</span>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-quote">"Tempatnya Instagrammable tapi gak lebay. Vibe-nya pas banget buat nongkrong sama teman atau nugas sendirian."</p>
+      <span class="testi-author">— Dinda R., Content Creator</span>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== INFO ===== -->
+<section class="info-section" id="info">
+  <div class="fade-in">
+    <p class="section-label">Jam Operasional</p>
+    <h2 class="section-title">Kapan Kami<br><em>Buka</em></h2>
+    <!-- Baris tabel diisi otomatis oleh main.js berdasarkan hari ini -->
+    <table class="hours-table"></table>
+  </div>
+  <div class="fade-in">
+    <p class="section-label">Lokasi</p>
+    <h2 class="section-title">Temukan<br><em>Kami</em></h2>
+   
+ <div class="map-placeholder">
+  <iframe 
+    src="https://www.google.com/maps?q=-6.200000,106.816666&z=15&output=embed"
+    width="100%" 
+    height="100%" 
+    style="border:0;" 
+    loading="lazy">
+  </iframe>
+</div>
+
+    <div class="address-detail">
+      <p>
+        Jl. Margonda Raya No. 88<br>
+        Depok, Jawa Barat 16424<br><br>
+        📞 (021) 7788-9900<br>
+        📧 <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="771f121b1b18371c18071e0412191d16591e13">[email&#160;protected]</a><br>
+        📸 @askasiakopi.id
+      </p>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-logo">Askasia <span>Kopi</span></div>
+  <div class="footer-links">
+    <a href="#">Instagram</a>
+    <a href="#">TikTok</a>
+    <a href="#">GoFood</a>
+    <a href="#">GrabFood</a>
+  </div>
+  <p>© 2024 Askasia Kopi. All rights reserved.</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
